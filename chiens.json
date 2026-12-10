@@ -1,0 +1,107 @@
+[
+ {
+  "id": "BG-01",
+  "nom": "Kiki",
+  "decision": "inclus",
+  "motif": null,
+  "commentaire": null
+ },
+ {
+  "id": "BG-02",
+  "nom": "Rex",
+  "decision": "inclus",
+  "motif": null,
+  "commentaire": null
+ },
+ {
+  "id": "BG-03",
+  "nom": "Filou",
+  "decision": "inclus",
+  "motif": null,
+  "commentaire": null
+ },
+ {
+  "id": "BG-04",
+  "nom": "Whisky",
+  "decision": "inclus",
+  "motif": null,
+  "commentaire": null
+ },
+ {
+  "id": "BG-05",
+  "nom": "Moka",
+  "decision": "inclus",
+  "motif": null,
+  "commentaire": null
+ },
+ {
+  "id": "BG-06",
+  "nom": "Pépite",
+  "decision": "inclus",
+  "motif": null,
+  "commentaire": null
+ },
+ {
+  "id": "BG-07",
+  "nom": "Saucisse",
+  "decision": "exclu",
+  "motif": "TRT-CONC",
+  "commentaire": "traitement antiparasitaire récent"
+ },
+ {
+  "id": "BG-08",
+  "nom": "Oscar",
+  "decision": "inclus",
+  "motif": null,
+  "commentaire": null
+ },
+ {
+  "id": "BG-09",
+  "nom": "Filou",
+  "decision": "inclus",
+  "motif": null,
+  "commentaire": null
+ },
+ {
+  "id": "BG-10",
+  "nom": "Nala",
+  "decision": "inclus",
+  "motif": null,
+  "commentaire": null
+ },
+ {
+  "id": "BG-11",
+  "nom": "Ulysse",
+  "decision": "inclus",
+  "motif": null,
+  "commentaire": null
+ },
+ {
+  "id": "BG-12",
+  "nom": "Kiki",
+  "decision": "inclus",
+  "motif": null,
+  "commentaire": null
+ },
+ {
+  "id": "BG-13",
+  "nom": "Oslo",
+  "decision": "exclu",
+  "motif": "COMPORT",
+  "commentaire": "comportement incompatible avec le protocole"
+ },
+ {
+  "id": "BG-14",
+  "nom": "Biscuit",
+  "decision": "inclus",
+  "motif": null,
+  "commentaire": null
+ },
+ {
+  "id": "BG-15",
+  "nom": "Lune",
+  "decision": "exclu",
+  "motif": "SANTE",
+  "commentaire": "problème de santé à l’inclusion"
+ }
+]

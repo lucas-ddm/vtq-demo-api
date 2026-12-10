@@ -1,0 +1,12 @@
+{
+ "id": "GR-2026-04",
+ "titre": "Mesure du comportement chez le chien",
+ "statut": "en cours",
+ "date_situation": "2026-12-09",
+ "chiens_inclus": 12,
+ "chiens_exclus": 3,
+ "pesees_attendues": 48,
+ "pesees_saisies": 38,
+ "pesees_validees": 31,
+ "definition_avancement": "pesées validées ÷ pesées attendues"
+}

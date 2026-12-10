@@ -1,0 +1,32 @@
+[
+ {
+  "id": "chien",
+  "sens": "identifiant unique du chien",
+  "unite": null,
+  "valeurs": "BG-01 à BG-15"
+ },
+ {
+  "id": "poids",
+  "sens": "poids mesuré du chien",
+  "unite": "kg",
+  "valeurs": "nombre entre 8 et 18"
+ },
+ {
+  "id": "motif",
+  "sens": "raison de l’exclusion",
+  "unite": null,
+  "valeurs": "TRT-CONC, COMPORT ou SANTE, plus un commentaire"
+ },
+ {
+  "id": "avancement",
+  "sens": "pesées validées ÷ pesées attendues",
+  "unite": "%",
+  "valeurs": "calculé à une date donnée"
+ },
+ {
+  "id": "cloture",
+  "sens": "fin de l’étude",
+  "unite": null,
+  "valeurs": "seulement si toutes les pesées sont validées ; réservée au Directeur d’étude"
+ }
+]

@@ -1,0 +1,268 @@
+[
+ {
+  "id": 1,
+  "chienId": "BG-01",
+  "semaine": 1,
+  "poids_kg": 11.8,
+  "statut": "validée"
+ },
+ {
+  "id": 2,
+  "chienId": "BG-01",
+  "semaine": 2,
+  "poids_kg": 11.9,
+  "statut": "validée"
+ },
+ {
+  "id": 3,
+  "chienId": "BG-01",
+  "semaine": 3,
+  "poids_kg": 12.1,
+  "statut": "validée"
+ },
+ {
+  "id": 4,
+  "chienId": "BG-01",
+  "semaine": 4,
+  "poids_kg": 12.2,
+  "statut": "à valider"
+ },
+ {
+  "id": 5,
+  "chienId": "BG-02",
+  "semaine": 1,
+  "poids_kg": 13.2,
+  "statut": "validée"
+ },
+ {
+  "id": 6,
+  "chienId": "BG-02",
+  "semaine": 2,
+  "poids_kg": 13,
+  "statut": "validée"
+ },
+ {
+  "id": 7,
+  "chienId": "BG-02",
+  "semaine": 3,
+  "poids_kg": 13.1,
+  "statut": "validée"
+ },
+ {
+  "id": 8,
+  "chienId": "BG-02",
+  "semaine": 4,
+  "poids_kg": 13.3,
+  "statut": "à valider"
+ },
+ {
+  "id": 9,
+  "chienId": "BG-03",
+  "semaine": 1,
+  "poids_kg": 10.4,
+  "statut": "validée"
+ },
+ {
+  "id": 10,
+  "chienId": "BG-03",
+  "semaine": 2,
+  "poids_kg": 10.6,
+  "statut": "validée"
+ },
+ {
+  "id": 11,
+  "chienId": "BG-03",
+  "semaine": 3,
+  "poids_kg": 10.7,
+  "statut": "à valider"
+ },
+ {
+  "id": 12,
+  "chienId": "BG-04",
+  "semaine": 1,
+  "poids_kg": 12.2,
+  "statut": "validée"
+ },
+ {
+  "id": 13,
+  "chienId": "BG-04",
+  "semaine": 2,
+  "poids_kg": 12.4,
+  "statut": "à valider"
+ },
+ {
+  "id": 14,
+  "chienId": "BG-05",
+  "semaine": 1,
+  "poids_kg": 9.8,
+  "statut": "validée"
+ },
+ {
+  "id": 15,
+  "chienId": "BG-05",
+  "semaine": 2,
+  "poids_kg": 9.9,
+  "statut": "validée"
+ },
+ {
+  "id": 16,
+  "chienId": "BG-05",
+  "semaine": 3,
+  "poids_kg": 10,
+  "statut": "validée"
+ },
+ {
+  "id": 17,
+  "chienId": "BG-05",
+  "semaine": 4,
+  "poids_kg": 10.1,
+  "statut": "à valider"
+ },
+ {
+  "id": 18,
+  "chienId": "BG-06",
+  "semaine": 1,
+  "poids_kg": 12.7,
+  "statut": "validée"
+ },
+ {
+  "id": 19,
+  "chienId": "BG-06",
+  "semaine": 2,
+  "poids_kg": 12.5,
+  "statut": "validée"
+ },
+ {
+  "id": 20,
+  "chienId": "BG-06",
+  "semaine": 3,
+  "poids_kg": 12.8,
+  "statut": "validée"
+ },
+ {
+  "id": 21,
+  "chienId": "BG-06",
+  "semaine": 4,
+  "poids_kg": 12.9,
+  "statut": "à valider"
+ },
+ {
+  "id": 22,
+  "chienId": "BG-08",
+  "semaine": 1,
+  "poids_kg": 11.1,
+  "statut": "validée"
+ },
+ {
+  "id": 23,
+  "chienId": "BG-08",
+  "semaine": 2,
+  "poids_kg": 11.3,
+  "statut": "validée"
+ },
+ {
+  "id": 24,
+  "chienId": "BG-08",
+  "semaine": 3,
+  "poids_kg": 11.2,
+  "statut": "validée"
+ },
+ {
+  "id": 25,
+  "chienId": "BG-09",
+  "semaine": 1,
+  "poids_kg": 13,
+  "statut": "validée"
+ },
+ {
+  "id": 26,
+  "chienId": "BG-09",
+  "semaine": 2,
+  "poids_kg": 13.2,
+  "statut": "validée"
+ },
+ {
+  "id": 27,
+  "chienId": "BG-10",
+  "semaine": 1,
+  "poids_kg": 10.9,
+  "statut": "validée"
+ },
+ {
+  "id": 28,
+  "chienId": "BG-10",
+  "semaine": 2,
+  "poids_kg": 11,
+  "statut": "validée"
+ },
+ {
+  "id": 29,
+  "chienId": "BG-10",
+  "semaine": 3,
+  "poids_kg": 11.1,
+  "statut": "validée"
+ },
+ {
+  "id": 30,
+  "chienId": "BG-11",
+  "semaine": 1,
+  "poids_kg": 12.3,
+  "statut": "validée"
+ },
+ {
+  "id": 31,
+  "chienId": "BG-11",
+  "semaine": 2,
+  "poids_kg": 12.4,
+  "statut": "validée"
+ },
+ {
+  "id": 32,
+  "chienId": "BG-11",
+  "semaine": 3,
+  "poids_kg": 12.2,
+  "statut": "validée"
+ },
+ {
+  "id": 33,
+  "chienId": "BG-12",
+  "semaine": 1,
+  "poids_kg": 9.6,
+  "statut": "validée"
+ },
+ {
+  "id": 34,
+  "chienId": "BG-12",
+  "semaine": 2,
+  "poids_kg": 9.7,
+  "statut": "validée"
+ },
+ {
+  "id": 35,
+  "chienId": "BG-12",
+  "semaine": 3,
+  "poids_kg": 9.9,
+  "statut": "validée"
+ },
+ {
+  "id": 36,
+  "chienId": "BG-14",
+  "semaine": 1,
+  "poids_kg": 11.6,
+  "statut": "validée"
+ },
+ {
+  "id": 37,
+  "chienId": "BG-14",
+  "semaine": 2,
+  "poids_kg": 11.8,
+  "statut": "validée"
+ },
+ {
+  "id": 38,
+  "chienId": "BG-14",
+  "semaine": 3,
+  "poids_kg": 11.7,
+  "statut": "à valider"
+ }
+]
