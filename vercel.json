@@ -1,3 +1,9 @@
 {
-  "rewrites": [{ "source": "/mcp", "destination": "/api/mcp" }]
+  "rewrites": [
+    { "source": "/mcp", "destination": "/api/mcp" },
+    { "source": "/etudes/:id", "destination": "/api/rest?r=etude&id=:id" },
+    { "source": "/chiens", "destination": "/api/rest?r=chiens" },
+    { "source": "/pesees", "destination": "/api/rest?r=pesees" },
+    { "source": "/contrat", "destination": "/api/rest?r=contrat" }
+  ]
 }
